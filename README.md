@@ -41,18 +41,6 @@ Lead Security Engineer for a digital bank running on AWS. I started in penetrati
 
 ---
 
-## 🧭 Career
-
-| Period | Role | Focus |
-| --- | --- | --- |
-| Nov 2026 – now | **Lead Security Engineer** | Digital banking & fintech: AppSec, cloud security, incident response, compliance |
-| Mar 2026 – Nov 2026 | **Security Team Lead** | Consumer finance: led pentest, code review, audit and hardening; built an AI-powered security control center |
-| Apr 2025 – Mar 2026 | **Security Engineer** | Digital banking: web & mobile pentest, code review, AWS audits · 🏆 Townhall Special Recognition |
-| Apr 2024 – Apr 2025 | **Penetration Tester** | Web & mobile pentest for banking, finance, e-commerce and telecom clients |
-| Dec 2023 – Apr 2024 | **Penetration Tester** | Web pentest for banks and government; research on LLM fine-tuning |
-
----
-
 ## 🧩 Featured Projects
 
 <div align="center">
